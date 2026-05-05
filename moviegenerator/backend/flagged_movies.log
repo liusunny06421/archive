@@ -1,0 +1,24 @@
+Flagged Movies Log - 2026-01-05 12:23:48.983359
+================================================================================
+
+TMDB ID: 194662, CSV Name: "Birdman", TMDB Name: "Birdman or (The Unexpected Virtue of Ignorance)", Similarity: 0.27
+TMDB ID: 9763, CSV Name: "Goal!: The Dream Begins", TMDB Name: "Goal!", Similarity: 0.32
+TMDB ID: 310706, CSV Name: "Black Water Transit", Error: Movie not found in TMDB
+TMDB ID: 13983, CSV Name: "Finishing The Game", TMDB Name: "Finishing the Game: The Search for a New Bruce Lee", Similarity: 0.54
+TMDB ID: 533, CSV Name: "The Curse of the Were-Rabbit", TMDB Name: "Wallace & Gromit: The Curse of the Were-Rabbit", Similarity: 0.71
+TMDB ID: 194662, CSV Name: "Birdman", TMDB Name: "Birdman or (The Unexpected Virtue of Ignorance)", Similarity: 0.27
+TMDB ID: 208763, CSV Name: "Forbidden Kingdom", TMDB Name: "Forbidden Empire", Similarity: 0.67
+TMDB ID: 242575, CSV Name: "Guten Tag, Ramón", TMDB Name: "Good Day, Ramon", Similarity: 0.55
+TMDB ID: 208763, CSV Name: "Forbidden Kingdom", TMDB Name: "Forbidden Empire", Similarity: 0.67
+TMDB ID: 13983, CSV Name: "Finishing The Game", TMDB Name: "Finishing the Game: The Search for a New Bruce Lee", Similarity: 0.54
+TMDB ID: 4550, CSV Name: "Sympathy for Lady Vengeance", TMDB Name: "Lady Vengeance", Similarity: 0.68
+TMDB ID: 10014, CSV Name: "A Nightmare on Elm Street Part 2: Freddy's Revenge", Error: (sqlite3.OperationalError) disk I/O error
+[SQL: INSERT INTO movies (tmdb_id, title, overview, release_date, poster_path, genres) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: (10014, "A Nightmare on Elm Street Part 2: Freddy's Revenge", 'A teenage boy is haunted in his dreams by deceased child murderer Freddy Krueger, who is out to possess him in order to continue his reign of terror in the real world.', '1985-11-01', '/rvAmOv0sZcoQCyJjHPQN4wU8ut4.jpg', '["Horror"]')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+TMDB ID: 208763, CSV Name: "Forbidden Kingdom", TMDB Name: "Forbidden Empire", Similarity: 0.67
+TMDB ID: 208763, CSV Name: "Forbidden Kingdom", TMDB Name: "Forbidden Empire", Similarity: 0.67
+TMDB ID: 533, CSV Name: "The Curse of the Were-Rabbit", TMDB Name: "Wallace & Gromit: The Curse of the Were-Rabbit", Similarity: 0.71
+TMDB ID: 18886, CSV Name: "Flight of the Intruder", Error: 
+TMDB ID: 194662, CSV Name: "Birdman", TMDB Name: "Birdman or (The Unexpected Virtue of Ignorance)", Similarity: 0.27
+TMDB ID: 49953, CSV Name: "A Turtle's Tale: Sammy's Adventures", Error: 

@@ -1,0 +1,72 @@
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753346929,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753346934,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753346937,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753346937,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753354860,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753354860,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"","hasPassword":false},"timestamp":1767753451838,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"","hasPassword":false},"timestamp":1767753452938,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"d","hasPassword":true},"timestamp":1767753454971,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:14","message":"handleSubmit entry","data":{"username":"d","loadingBefore":false},"timestamp":1767753454972,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"AuthContext.tsx:49","message":"AuthContext login entry","data":{"username":"d"},"timestamp":1767753454973,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"api.ts:155","message":"authAPI.login entry","data":{"username":"d","baseURL":"http://127.0.0.1:8000"},"timestamp":1767753454973,"sessionId":"debug-session","runId":"initial","hypothesisId":"D"}
+{"location":"api.ts:159","message":"about to post /api/auth/login","data":{"url":"http://127.0.0.1:8000/api/auth/login"},"timestamp":1767753454973,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":true},"timestamp":1767753454976,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753481126,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753481127,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753481127,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753481127,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"sunnyliu","hasPassword":true},"timestamp":1767753487338,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"AuthContext.tsx:49","message":"AuthContext login entry","data":{"username":"sunnyliu"},"timestamp":1767753487340,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"api.ts:155","message":"authAPI.login entry","data":{"username":"sunnyliu","baseURL":"http://127.0.0.1:8000"},"timestamp":1767753487340,"sessionId":"debug-session","runId":"initial","hypothesisId":"D"}
+{"location":"LoginPage.tsx:14","message":"handleSubmit entry","data":{"username":"sunnyliu","loadingBefore":false},"timestamp":1767753487339,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"api.ts:159","message":"about to post /api/auth/login","data":{"url":"http://127.0.0.1:8000/api/auth/login"},"timestamp":1767753487340,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":true},"timestamp":1767753487342,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753490292,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753490292,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753490293,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753490293,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"","hasPassword":false},"timestamp":1767753491204,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"bing","hasPassword":true},"timestamp":1767753496844,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:14","message":"handleSubmit entry","data":{"username":"bing","loadingBefore":false},"timestamp":1767753496845,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"api.ts:159","message":"about to post /api/auth/login","data":{"url":"http://127.0.0.1:8000/api/auth/login"},"timestamp":1767753496846,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"AuthContext.tsx:49","message":"AuthContext login entry","data":{"username":"bing"},"timestamp":1767753496846,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":true},"timestamp":1767753496848,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"api.ts:155","message":"authAPI.login entry","data":{"username":"bing","baseURL":"http://127.0.0.1:8000"},"timestamp":1767753496846,"sessionId":"debug-session","runId":"initial","hypothesisId":"D"}
+{"location":"LoginPage.tsx:23","message":"login error caught","data":{"error":"timeout of 10000ms exceeded"},"timestamp":1767753506859,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:25","message":"finally block, resetting loading","data":{},"timestamp":1767753506864,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753506867,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753520867,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753520867,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753520868,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753520868,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753549860,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753549859,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:mount","message":"LoginPage mounted","data":{"loadingInitial":false},"timestamp":1767753549860,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753549860,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"","hasPassword":false},"timestamp":1767753615002,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"sunnyliu","hasPassword":true},"timestamp":1767753622218,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:14","message":"handleSubmit entry","data":{"username":"sunnyliu","loadingBefore":false},"timestamp":1767753622219,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"AuthContext.tsx:49","message":"AuthContext login entry","data":{"username":"sunnyliu"},"timestamp":1767753622219,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"api.ts:155","message":"authAPI.login entry","data":{"username":"sunnyliu","baseURL":"http://127.0.0.1:8000"},"timestamp":1767753622220,"sessionId":"debug-session","runId":"initial","hypothesisId":"D"}
+{"location":"api.ts:159","message":"about to post /api/auth/login","data":{"url":"http://127.0.0.1:8000/api/auth/login"},"timestamp":1767753622221,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":true},"timestamp":1767753622225,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:23","message":"login error caught","data":{"error":"timeout of 10000ms exceeded"},"timestamp":1767753632230,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":false},"timestamp":1767753632237,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:25","message":"finally block, resetting loading","data":{},"timestamp":1767753632232,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:23","message":"login error caught","data":{"error":"Request failed with status code 401","status":401,"detail":"Incorrect username or password"},"timestamp":1767753907396,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:25","message":"finally block, resetting loading","data":{},"timestamp":1767753907399,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"api.ts:164","message":"post returned successfully","data":{"status":200,"hasData":true},"timestamp":1767753907819,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"AuthContext.tsx:50","message":"authAPI.login returned","data":{"hasAccessToken":true},"timestamp":1767753907819,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:21","message":"login success, navigating","data":{"username":"sunnyliu"},"timestamp":1767753907838,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:25","message":"finally block, resetting loading","data":{},"timestamp":1767753907839,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
+{"location":"LoginPage.tsx:buttonClick","message":"button clicked","data":{"loading":false,"disabled":false,"username":"sunnyliu","hasPassword":true},"timestamp":1767753918138,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:14","message":"handleSubmit entry","data":{"username":"sunnyliu","loadingBefore":false},"timestamp":1767753918140,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"AuthContext.tsx:49","message":"AuthContext login entry","data":{"username":"sunnyliu"},"timestamp":1767753918141,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"api.ts:155","message":"authAPI.login entry","data":{"username":"sunnyliu","baseURL":"http://127.0.0.1:8000"},"timestamp":1767753918141,"sessionId":"debug-session","runId":"initial","hypothesisId":"D"}
+{"location":"api.ts:159","message":"about to post /api/auth/login","data":{"url":"http://127.0.0.1:8000/api/auth/login"},"timestamp":1767753918141,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:loadingChange","message":"loading state changed","data":{"loading":true},"timestamp":1767753918145,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"api.ts:164","message":"post returned successfully","data":{"status":200,"hasData":true},"timestamp":1767753918590,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"AuthContext.tsx:50","message":"authAPI.login returned","data":{"hasAccessToken":true},"timestamp":1767753918591,"sessionId":"debug-session","runId":"initial","hypothesisId":"B"}
+{"location":"LoginPage.tsx:21","message":"login success, navigating","data":{"username":"sunnyliu"},"timestamp":1767753918601,"sessionId":"debug-session","runId":"initial","hypothesisId":"A"}
+{"location":"LoginPage.tsx:25","message":"finally block, resetting loading","data":{},"timestamp":1767753918602,"sessionId":"debug-session","runId":"initial","hypothesisId":"C"}
